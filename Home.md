@@ -6,3 +6,11 @@ Welcome to the demo_proyecto wiki!
     3. Visión
 2. Descripción del problema
      1. Planteamiento del problema
+3. Marco Jurídico - Administrativo
+4. Atribuciones 
+5. Estructura Organica
+6. Organigrama
+7. Descripción de funciones
+8. Glosario
+9. Firma de Revisión
+10. Firma de Autorización  
